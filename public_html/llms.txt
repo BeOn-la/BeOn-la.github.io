@@ -1,0 +1,44 @@
+# BeOn
+
+> BeOn is a Digital Commerce and AI consultancy for CPG, Beauty, Pharma / Consumer Health and Pet Care brands and retailers. It works with two engines: BeOn dComm (the Digital Commerce Growth Ecosystem, to win on the digital shelf and in AI answers) and BeOn AI (AI-Augmented Commerce, which redesigns commercial decisions with AI). Global teams and clients. Tagline: "Tomorrow's Growth. Today."
+
+BeOn es una consultora de Digital Commerce e IA para marcas y retailers de consumo masivo, belleza, farma / consumer health y mascotas. Ayuda a ganar en la góndola (o anaquel) digital de retailers como Amazon y Mercado Libre y en las respuestas de asistentes de IA como ChatGPT, Gemini o Claude.
+
+## Key facts
+- 200+ brands supported; one partner, end-to-end.
+- 500+ projects in 60+ markets, with our own teams. +40 years of CPG experience among founding partners; +35 professionals; 10 years supporting commercial transformation in FMCG, Beauty, Consumer Health and Pet Care.
+- Experience on Amazon, Mercado Libre, PeYa, noon, Boots and Droga Raia, among many others. Certified Amazon SPN and Mercado Libre experts.
+- Vendor-agnostic. Solutions plug into existing PIM/DAM, agencies, BI, ERP and retailer teams.
+- Two ways to work: Plug-in (one solution added to what you have) or Connected (several solutions on one data spine, one Customer Success team).
+
+## BeOn dComm solutions (from strategic to tactical)
+- [Strategic Advisory](https://www.beonglobal.co/en/solutions/strategic-advisory/): where to play, how to win and what to build; dComm IQ capability assessment, eGTM, digital JBP with retailers, change management.
+- [Upskilling](https://www.beonglobal.co/en/solutions/upskilling-dcomm-black-belt/): dComm Black Belt Program (5 belts, White to Black), Vitamin Sessions, Channel and Retailer Playbooks, AI role-play.
+- [PeS · Digital Shelf Analytics](https://www.beonglobal.co/en/solutions/pes-digital-shelf-analytics/): availability, price, promotions, content health, search and share of visibility by retailer, brand and SKU; automated alerts and dynamic dashboards.
+- [eContent PDP Booster](https://www.beonglobal.co/en/solutions/econtent-pdp-booster/): PDP audits, eContent Factory (images, A+, Brand Stores, video), SEO/AEO copywriting, Voice of the Shopper, agent-ready content that AI assistants can cite.
+- [eCatalog](https://www.beonglobal.co/en/solutions/ecatalog/): one source of truth for brand and retailer visual and copywriting eContent; PIM/DAM updates and catalog health checks.
+- [eStore Management](https://www.beonglobal.co/en/solutions/estore-management/): automatic, semi-automatic and manual syndication to every retailer, with SLAs by asset type.
+- [Retail Media Hub](https://www.beonglobal.co/en/solutions/retail-media-hub/): Retail Media Playbook, way-of-working consultancy and Retail Media Asset Factory.
+- [Digital Sales Tracking](https://www.beonglobal.co/en/solutions/digital-sales-tracking/): single source of truth from sell-in to sell-out; dynamic dashboards for Mercado Libre, inventory and retail media.
+
+## BeOn AI
+- [AI-Augmented Commerce](https://www.beonglobal.co/en/#ai): redesigns commercial decision processes with AI; measured by decisions and P&L impact, not models deployed. Five areas: use-case selection, decision-ready data, decision-process redesign, solution selection and orchestration, adoption and change management.
+- Free AI Commercial Opportunity Assessment in five weeks: working session with Commercial Leadership to map target decision processes (week 1); team interviews and P&L impact vs. feasibility matrix (weeks 2–4); proposal of the first process to address, with clear business objectives behind the intervention (week 5).
+
+## Results
+- +24% brand visibility after data-led JBP negotiations.
+- +38pp eContent KPI on key regional platforms.
+- −80% effort processing retailer sell-out, sell-in, stock and shares.
+- 10/10 PDP quality score on Amazon, with improvements in sales rank, search and share of answer in LLMs for CPG, Beauty and Personal Care brands globally.
+- −50% effort integrating eTailer sell-out, linking shelf execution quality to omnichannel sales.
+- 5 months to design and launch a multi-brand ecosystem: +100 stores and +2,800 partners in year 1.
+- #1 store: the online store was top-grossing in year 1 and doubled sales in year 2.
+
+## Pages
+- [Sitio en español (LatAm)](https://www.beonglobal.co/): incluye preguntas frecuentes en #faq.
+- [English site](https://www.beonglobal.co/en/): includes FAQ at #faq.
+- [Blog](https://www.beonglobal.co/blog-news-beon/)
+
+## Contact
+- Email: hello@beon.la · Phone: +34 626 686 756
+- LinkedIn: https://www.linkedin.com/company/beon-digital-transformation-partners/

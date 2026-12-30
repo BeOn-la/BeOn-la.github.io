@@ -1,0 +1,85 @@
+# beonglobal.co · web estática que reemplaza al WordPress (Apache / SiteGround)
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Forzar https y www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^beonglobal\.co$ [NC]
+RewriteRule ^(.*)$ https://www.beonglobal.co/$1 [R=301,L]
+
+# Redirecciones 301 de las URLs del WordPress anterior
+RewriteRule ^soluciones/?$ /#solutions [R=301,L,NE]
+RewriteRule ^en/solutions/?$ /en/#solutions [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/?$ /#ecosystem [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/?$ /en/#ecosystem [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/asesoramiento\-estrategico/?$ /soluciones/strategic-advisory/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/strategic\-consultancy/?$ /en/solutions/strategic-advisory/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/capacitacion\-y\-desarrollo/?$ /soluciones/upskilling-dcomm-black-belt/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/learning\-development/?$ /en/solutions/upskilling-dcomm-black-belt/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/optimizacion\-de\-contenidos\-online/?$ /soluciones/econtent-pdp-booster/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/econtent\-optimization/?$ /en/solutions/econtent-pdp-booster/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/econtent\-pdp\-booster/?$ /soluciones/econtent-pdp-booster/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/econtent\-pdp\-booster\-eng/?$ /en/solutions/econtent-pdp-booster/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/retail\-media\-hub/?$ /soluciones/retail-media-hub/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/retail\-media\-hub\-eng/?$ /en/solutions/retail-media-hub/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/digital\-shelf\-analytics\-insights/?$ /soluciones/pes-digital-shelf-analytics/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/tracking\-online\-e\-insights/?$ /soluciones/digital-sales-tracking/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/online\-tracking\-insights/?$ /en/solutions/digital-sales-tracking/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/perfect\-estores/?$ /soluciones/pes-digital-shelf-analytics/ [R=301,L,NE]
+RewriteRule ^soluciones/digital\-sales\-one\-stop\-shop/perfect\-estores\-old/?$ /soluciones/pes-digital-shelf-analytics/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/perfect\-estores\-eng/?$ /en/solutions/pes-digital-shelf-analytics/ [R=301,L,NE]
+RewriteRule ^en/solutions/digital\-sales\-one\-stop\-shop\-eng/perfect\-estores\-eng\-old/?$ /en/solutions/pes-digital-shelf-analytics/ [R=301,L,NE]
+RewriteRule ^soluciones/data\-insights\-suite/bi\-assessment/?$ /soluciones/digital-sales-tracking/ [R=301,L,NE]
+RewriteRule ^soluciones/ai\-augmented\-capabilities/?$ /#ai [R=301,L,NE]
+RewriteRule ^en/solutions/ai\-augmented\-capabilities/?$ /en/#ai [R=301,L,NE]
+RewriteRule ^soluciones/ai\-augmented\-capabilities/organizaciones\-comerciales\-potenciadas\-con\-ia\-consultoria\-ia/?$ /#ai [R=301,L,NE]
+RewriteRule ^en/solutions/ai\-augmented\-capabilities/ai\-augmented\-commercial\-organizations\-consulting/?$ /en/#ai [R=301,L,NE]
+RewriteRule ^soluciones/ai\-augmented\-capabilities/ai\-data\-readiness/?$ /#ai [R=301,L,NE]
+RewriteRule ^en/solutions/ai\-augmented\-capabilities/ai\-data\-readiness\-services/?$ /en/#ai [R=301,L,NE]
+RewriteRule ^soluciones/ai\-augmented\-capabilities/desarrollo\-de\-agentes\-comerciales\-con\-ia/?$ /#ai [R=301,L,NE]
+RewriteRule ^en/solutions/ai\-augmented\-capabilities/ai\-commercial\-agent\-development/?$ /en/#ai [R=301,L,NE]
+RewriteRule ^nosotros/?$ /#about [R=301,L,NE]
+RewriteRule ^en/about/?$ /en/#about [R=301,L,NE]
+RewriteRule ^contacto/?$ /#contact [R=301,L,NE]
+RewriteRule ^en/contact/?$ /en/#contact [R=301,L,NE]
+RewriteRule ^en/prueba/?$ /en/ [R=301,L,NE]
+RewriteRule ^category/blog/?$ /blog-news-beon/ [R=301,L,NE]
+RewriteRule ^en/category/blog\-en/?$ /en/blog-news-beon-eng/ [R=301,L,NE]
+RewriteRule ^author/beonglobal/?$ /blog-news-beon/ [R=301,L,NE]
+RewriteRule ^beon\-es\.html/?$ / [R=301,L,NE]
+RewriteRule ^beon\-en\.html/?$ /en/ [R=301,L,NE]
+RewriteRule ^tag/ /blog-news-beon/ [R=301,L]
+RewriteRule ^en/tag/ /en/blog-news-beon-eng/ [R=301,L]
+RewriteRule ^elementskit-content/ / [R=301,L]
+RewriteRule ^feed/?$ /blog-news-beon/ [R=301,L]
+RewriteRule ^en/feed/?$ /en/blog-news-beon-eng/ [R=301,L]
+RewriteRule ^wp-login\.php$ / [R=301,L]
+RewriteRule ^wp-admin(/.*)?$ / [R=301,L]
+</IfModule>
+
+# Compresión (Lighthouse: "Enable text compression")
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript application/json image/svg+xml application/manifest+json
+</IfModule>
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType application/manifest+json .webmanifest
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpg|jpeg|webp|svg|pdf|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # /assets/ usa nombres con hash: se puede cachear un año
+  <If "%{REQUEST_URI} =~ m#^/assets/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
