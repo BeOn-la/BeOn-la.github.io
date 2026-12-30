@@ -1,6 +1,3 @@
-Archivos del WordPress actual que la web nueva sigue usando (imágenes y PDF del blog).
-Copiarlos tal cual, con la misma ruta, desde el servidor actual:
-
 /wp-content/uploads/2019/05/Crecimiento-y-desafios-del-eCommerce-en-Brasil.jpg
 /wp-content/uploads/2019/05/Crecimiento-y-desafios-del-eCommerce-en-Brasil01.jpg
 /wp-content/uploads/2019/05/Crecimiento-y-desafios-del-eCommerce-en-Brasil02.jpg
